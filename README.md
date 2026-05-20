@@ -129,14 +129,14 @@ pizza_sales_analysis/
 
 ## 🧠 Compétences démontrées
 
-✔ Slicing, filtrage avancé et manipulation de DataFrames
-✔ Gestion des valeurs manquantes & doublons
-✔ Agrégations, groupements & statistiques descriptives
-✔ Fusion multi-sources (CSV + Excel) via merge & concat
-✔ Préparation des données pour analyse ou machine learning
-✔ Nettoyage et transformation de texte
-✔ Visualisation via Seaborn et Matplotlib
-✔ Méthodologie d’analyse structurée appliquée à des données réelles
+- ✔ Slicing, filtrage avancé et manipulation de DataFrames
+- ✔ Gestion des valeurs manquantes & doublons
+- ✔ Agrégations, groupements & statistiques descriptives
+- ✔ Fusion multi-sources (CSV + Excel) via merge & concat
+- ✔ Préparation des données pour analyse ou machine learning
+- ✔ Nettoyage et transformation de texte
+- ✔ Visualisation via Seaborn et Matplotlib
+- ✔ Méthodologie d’analyse structurée appliquée à des données réelles
 
 
 ## 🔧 Pistes d’amélioration
