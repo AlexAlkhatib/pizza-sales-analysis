@@ -116,14 +116,21 @@ Permet d’analyser la distribution des prix selon le type de pizza.
 ## 📂 Structure du projet
 
 ```
-pizza_sales_analysis/
- ├── pizza_sales.xlsx
- ├── pizza_size.csv
- ├── pizza_category.csv
- ├── another_pizza_sales.xlsx
- ├── pizza_sales_voucher.xlsx
- ├── pizza_sales_analysis.py      # Ton script principal
- └── README.md
+pizza-sales-analysis/
+├── LICENSE.md
+├── README.md
+├── data/
+│   ├── another_pizza_sales.xlsx
+│   ├── pizza_category.csv
+│   ├── pizza_sales.xlsx
+│   ├── pizza_sales_voucher.xlsx
+│   └── pizza_size.csv
+├── pizza_sales_analysis.ipynb
+├── pizza_sales_analysis.pdf
+└── streamlit/
+    ├── app.py
+    └── requirements.txt
+
 ```
 
 
